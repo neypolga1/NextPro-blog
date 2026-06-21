@@ -12,7 +12,13 @@ const nextConfig: NextConfig = {
       protocol: 'https',
       hostname: 'enduring-flamingo-64.eu-west-1.convex.cloud',
       port: '',
-    }
+    },
+    {
+      protocol: 'https',
+      hostname: 'outgoing-owl-738.convex.cloud',
+      port: '',
+      pathname: '/**',
+    },
     ]
   }
 };
